@@ -1,7 +1,7 @@
 SECUREBASE — Unified Cybersecurity Operations Platform
 "Your Security. One Command Center."
 
-SecureBase is a unified security operations center (SOC) and command application that integrates Prashant Kumar's four core cybersecurity projects into a synchronized, single-pane-of-glass dashboard.
+SecureBase is a unified security operations center (SOC) and command application that integrates anshika four core cybersecurity projects into a synchronized, single-pane-of-glass dashboard.
 
 🎯 Discovered Projects & Integration Architecture
 SecureBase unifies four cybersecurity systems discovered from 
