@@ -4,43 +4,9 @@ SECUREBASE — Unified Cybersecurity Operations Platform
 SecureBase is a unified security operations center (SOC) and command application that integrates Prashant Kumar's four core cybersecurity projects into a synchronized, single-pane-of-glass dashboard.
 
 🎯 Discovered Projects & Integration Architecture
-SecureBase unifies four cybersecurity systems discovered from prashantk.tech:
+SecureBase unifies four cybersecurity systems discovered from 
 
-VerifEye Browser Security Extension (/extension)
 
-Repository: PrashantcodeX/VerifEye_extension
-Type: Chrome Manifest V3 Browser Extension & Real-time Phishing Interceptor.
-Capabilities: Sub-10ms URL heuristics, Shannon character entropy calculation (
-H
-=
-−
-∑
-p
-log
-2
-⁡
-p
-), suspicious TLD detection, homoglyph attack prevention, and simulated blocked.html quarantine modal.
-Python Port Reconnaissance Engine (/port-scanner & /scans)
-
-Repository: PrashantcodeX/Python_port_Scanner
-Type: Multi-threaded Network Reconnaissance & Socket Telemetry.
-Capabilities: High-throughput concurrent TCP/UDP socket probes, service version banner extraction (FTP, SSH, Telnet, HTTP, SMB, RDP, MySQL), latency benchmarks, and automatic population into the Asset Inventory.
-RapidScan v1.2 Multi-Tool Orchestrator (/rapidscan & /vulnerabilities)
-
-Repository: PrashantcodeX/rapid-Scan
-Type: Offensive Web Vulnerability Automation & Multi-Tool Orchestrator.
-Capabilities: Coordinates Nmap, Nikto, SQLMap, XSSer, Sublist3r, and WhatWeb. Normalizes disparate scanner outputs into unified CVSS v3.1 vulnerability records with remediation advice.
-OWASP Mobile Application Security Analyzer (/owasp-mobile & /tools)
-
-Repository: PrashantcodeX/OWASP_Project
-Type: Static Application Security Testing (SAST) & AST Analyzer.
-Capabilities: Audits Android APK and iOS IPA packages against 15+ OWASP Mobile Top 10 categories: hardcoded AWS/IAM credentials, cleartext HTTP, debuggable bit flags, ADB backup risks, and dangerous runtime permissions. Computes security grades (
-A
-+
- to 
-F
-).
 🎨 Visual Identity & Design System
 Glassmorphism Water Morphism: Deep background blur (backdrop-blur-2xl / 24–28px), subtle specular reflections (water-reflection), and translucent dark charcoal surfaces (rgba(20, 21, 26, 0.68)).
 Poppy, High-Contrast Cyber Palette (Strictly avoiding generic AI purple/blue):
