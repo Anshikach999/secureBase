@@ -7,25 +7,6 @@ SecureBase is a unified security operations center (SOC) and command application
 SecureBase unifies four cybersecurity systems discovered from 
 
 
-🎨 Visual Identity & Design System
-Glassmorphism Water Morphism: Deep background blur (backdrop-blur-2xl / 24–28px), subtle specular reflections (water-reflection), and translucent dark charcoal surfaces (rgba(20, 21, 26, 0.68)).
-Poppy, High-Contrast Cyber Palette (Strictly avoiding generic AI purple/blue):
-Primary Brand Accent: Red-Orange (#FF3B24) & Electric Sunset (#FF6045)
-Operational & Safe State: Neon Mint Emerald (#00F5A0)
-Warning & Probing State: Cyber Amber (#FFB800)
-Critical CVE Defect State: Vivid Crimson (#FF2E54)
-Network & Socket Telemetry: Electric Aqua Cyan (#00E5FF)
-Base Charcoal: #08090B & #101114
-Design Form Factor:
-NO Pill Buttons: Strict, sharp, modern rectangular beveled aesthetic (rounded-md / rounded-lg).
-High information density inspired by the KYNTRA cybersecurity operations layout.
-🚀 Getting Started
-Prerequisites
-Node.js 18+ (tested on Node v24)
-npm 9+
-Installation & Local Run
-# Clone or enter workspace
-cd SecureBase
 
 # Install dependencies
 npm install
